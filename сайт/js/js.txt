@@ -1,0 +1,3 @@
+function showMessage() {
+    alert("Сайт успешно работает!");
+}
